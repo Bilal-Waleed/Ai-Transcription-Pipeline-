@@ -1,0 +1,16 @@
+fastapi==0.104.1
+uvicorn==0.24.0.post1
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+whisperx @ git+https://github.com/m-bain/whisperx.git
+torch==2.5.1 -f https://download.pytorch.org/whl/cpu
+torchaudio==2.5.1 -f https://download.pytorch.org/whl/cpu
+ffmpeg-python==0.2.0
+pydub==0.25.1
+numpy>=2.0.2
+python-multipart==0.0.5
+python-dotenv==1.0.1
+pyannote.audio==3.3.2
+matplotlib==3.9.2
+huggingface_hub[hf_xet]==0.35.1
+transformers==4.48.0
